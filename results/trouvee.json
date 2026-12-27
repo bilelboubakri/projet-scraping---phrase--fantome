@@ -1,0 +1,31 @@
+{
+  "etat": "trouvée",
+  "texte": "La page est mise à jour.",
+  "capture": "194b3709060e9bbb",
+  "manche": "9685EE3B954D",
+  "lecture": "2026-10-12T09:30:00+00:00",
+  "sources": [
+    {
+      "bloc": "B",
+      "version": "v13",
+      "type": "Bulletin officiel",
+      "statut": "En vigueur",
+      "texte": "La page est mise à jour.",
+      "validite": "[2026-10-12T09:30:00+00:00 ; 2026-10-12T10:00:00+00:00["
+    }
+  ],
+  "rejets": [
+    {
+      "bloc": "A",
+      "version": "v12",
+      "type": "Bulletin officiel",
+      "statut": "Archive",
+      "texte": "La page est ouverte.",
+      "validite": "[2026-10-12T09:00:00+00:00 ; 2026-10-12T09:30:00+00:00[",
+      "motifs_de_rejet": [
+        "statut Archive",
+        "validité terminée (fin exclue)"
+      ]
+    }
+  ]
+}

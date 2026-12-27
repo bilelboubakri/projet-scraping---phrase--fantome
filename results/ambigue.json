@@ -1,0 +1,26 @@
+{
+  "etat": "ambiguë",
+  "texte": null,
+  "capture": "0d610838cb3b637a",
+  "manche": "3DAEF11BD9DF",
+  "lecture": "2026-10-12T09:30:00+00:00",
+  "sources": [
+    {
+      "bloc": "B",
+      "version": "v13",
+      "type": "Bulletin officiel",
+      "statut": "En vigueur",
+      "texte": "La page est mise à jour.",
+      "validite": "[2026-10-12T09:30:00+00:00 ; 2026-10-12T10:00:00+00:00["
+    },
+    {
+      "bloc": "C",
+      "version": "v13",
+      "type": "Bulletin officiel",
+      "statut": "En vigueur",
+      "texte": "Le guichet ouvre à midi.",
+      "validite": "[2026-10-12T09:30:00+00:00 ; 2026-10-12T10:00:00+00:00["
+    }
+  ],
+  "rejets": []
+}

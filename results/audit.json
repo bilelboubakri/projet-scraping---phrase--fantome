@@ -1,0 +1,77 @@
+{
+  "visites": 160,
+  "accord_decision": 160,
+  "comparaisons": [
+    {
+      "regle": {
+        "vues_max": 12,
+        "vues_leurre": 6,
+        "leurres_min": 2
+      },
+      "legitimes": {
+        "bloquees": 10,
+        "total": 120,
+        "pourcentage": 8.3
+      },
+      "automatisees": {
+        "bloquees": 27,
+        "total": 40,
+        "pourcentage": 67.5
+      }
+    },
+    {
+      "regle": {
+        "vues_max": 10,
+        "vues_leurre": 6,
+        "leurres_min": 2
+      },
+      "legitimes": {
+        "bloquees": 13,
+        "total": 120,
+        "pourcentage": 10.8
+      },
+      "automatisees": {
+        "bloquees": 28,
+        "total": 40,
+        "pourcentage": 70.0
+      }
+    },
+    {
+      "regle": {
+        "vues_max": 16,
+        "vues_leurre": 6,
+        "leurres_min": 2
+      },
+      "legitimes": {
+        "bloquees": 0,
+        "total": 120,
+        "pourcentage": 0.0
+      },
+      "automatisees": {
+        "bloquees": 23,
+        "total": 40,
+        "pourcentage": 57.5
+      }
+    },
+    {
+      "regle": {
+        "vues_max": 16,
+        "vues_leurre": 6,
+        "leurres_min": 1
+      },
+      "legitimes": {
+        "bloquees": 0,
+        "total": 120,
+        "pourcentage": 0.0
+      },
+      "automatisees": {
+        "bloquees": 28,
+        "total": 40,
+        "pourcentage": 70.0
+      }
+    }
+  ],
+  "faux_blocages_par_scenario": {
+    "reload": 10
+  }
+}

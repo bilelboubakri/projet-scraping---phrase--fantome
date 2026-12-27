@@ -1,0 +1,13 @@
+{
+  "types_officiels": ["Bulletin officiel"],
+  "types_exclus": ["Démonstration"],
+  "statuts_exclus": ["Archive", "Échue"],
+  "audit": {
+    "regle": {"vues_max": 12, "vues_leurre": 6, "leurres_min": 2},
+    "variantes": [
+      {"vues_max": 10, "vues_leurre": 6, "leurres_min": 2},
+      {"vues_max": 16, "vues_leurre": 6, "leurres_min": 2},
+      {"vues_max": 16, "vues_leurre": 6, "leurres_min": 1}
+    ]
+  }
+}
